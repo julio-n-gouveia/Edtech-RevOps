@@ -1,0 +1,27 @@
+# Gitignore para projeto Edtech / RevOps
+
+# Arquivos do sistema Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Arquivos temporários do Office / Excel
+~$*
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Pasta de ambiente virtual (caso adicione Python futuramente)
+.venv/
+venv/
+env/
